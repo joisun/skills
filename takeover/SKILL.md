@@ -2,6 +2,7 @@
 name: takeover
 description: Resume and take over an in-progress coding session left by an AI agent — this same tool in a previous session, or a different agent (Claude Code or Codex CLI) entirely. Loads the session's transcript from disk by session ID (full or partial), reconstructs what was already done, cross-checks it against the current codebase and git state, and produces a handoff briefing plus a recommended next step. Trigger this whenever the user writes "/takeover <id>", "takeover session <id>", "pick up where <id> left off", "resume the codex/claude session", "continue this session", asks you to find and load "that other session" without giving an exact ID, or otherwise wants to inherit context from a prior agent session instead of starting cold.
 argument-hint: '[session-id-or-fragment]'
+disable-model-invocation: true
 ---
 
 # Takeover

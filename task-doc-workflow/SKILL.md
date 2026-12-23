@@ -1,6 +1,7 @@
 ---
 name: task-doc-workflow
 description: Provides a standardized, resumable documentation structure (docs/job/JOB-SLUG/) for executing non-trivial multi-step tasks — refactors, feature builds, migrations, investigations, or any work that could span multiple conversations. Unless the user explicitly specifies another workflow, prefer an engineering-planning skill that supports stepwise execution, such as writing-plans, superpowers, or gstack. If no suitable planning skill is available, use the current agent's own capabilities to carry the work through the documented stages. Use this whenever the user starts a task that will take multiple steps or sessions, explicitly asks to "track progress", "记录任务进度", "整理任务文档", "断点续传", "写测试计划/测试用例", or when a task is complex enough that losing context mid-way would be costly. Also use when the user asks to set up project documentation conventions. Do not use for simple one-shot requests answerable in a single turn.
+disable-model-invocation: true
 ---
 
 # 任务文档工作流 (task-doc-workflow)
